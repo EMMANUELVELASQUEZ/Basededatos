@@ -1,0 +1,5 @@
+# Ignore local gem installations
+vendor/
+
+# Ignore the database file
+database.db
